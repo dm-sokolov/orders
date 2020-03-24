@@ -11,30 +11,41 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using Newtonsoft.Json.Serialization;
+using Orders.Config;
+using Orders.DAL;
 
 namespace Orders
 {
     public class Startup
     {
-        public Startup(IConfiguration configuration)
+        public IConfiguration Configuration { get; }
+        private readonly IWebHostEnvironment _environment;
+
+        public Startup(IConfiguration configuration,
+                        IWebHostEnvironment environment)
         {
             Configuration = configuration;
+            _environment = environment;
         }
-
-        public IConfiguration Configuration { get; }
 
         // This method gets called by the runtime. Use this method to add services to the container.
         public void ConfigureServices(IServiceCollection services)
         {
-            // Add framework services.
-            services
-                .AddControllersWithViews()
-                .SetCompatibilityVersion(CompatibilityVersion.Version_3_0)
-                // Maintain property names during serialization. See:
-                // https://github.com/aspnet/Announcements/issues/194
-                .AddNewtonsoftJson(options => options.SerializerSettings.ContractResolver = new DefaultContractResolver());
 
-            // Add Kendo UI services to the services container
+            //Add framework services.
+           services
+               .AddControllersWithViews()
+
+               // Maintain property names during serialization. See:
+               // https://github.com/aspnet/Announcements/issues/194
+               .AddNewtonsoftJson(options => options.SerializerSettings.ContractResolver = new DefaultContractResolver());
+
+
+            services.AddSingleton<AppSessionFactory>();
+            services.AddScoped(x => x.GetRequiredService<AppSessionFactory>()
+                                                            .OpenSession());
+            services.Configure<DatabaseConfig>(Configuration.GetSection("Database"));
+
             services.AddKendo();
         }
 
