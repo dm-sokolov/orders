@@ -1,8 +1,7 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.ComponentModel;
-using System.Text;
 using Orders.Core.Enums;
+using Orders.Core.Extentions;
 using Orders.DTO.Base;
 
 namespace Orders.DTO
@@ -15,7 +14,9 @@ namespace Orders.DTO
         [DisplayName("Название")]
         public string Name { get; set; }
 
-        [DisplayName("Статус")]
         public OrderStatus OrderStatus { get; set; }
+
+        [DisplayName("Статус")] 
+        public string OrderStatusToString => OrderStatus.GetDescription();
     }
 }

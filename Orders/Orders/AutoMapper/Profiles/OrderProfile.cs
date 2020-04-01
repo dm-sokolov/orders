@@ -1,6 +1,7 @@
 ﻿using AutoMapper;
 using Orders.Core.Models;
 using Orders.DTO;
+using Utils.Kendo.Extensions;
 
 namespace Orders.AutoMapper.Profiles
 {

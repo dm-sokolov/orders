@@ -10,7 +10,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		global.json = global.json
 	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orders.Core", "Orders.Core\Orders.Core.csproj", "{A951DA43-99F5-4C3E-8554-2028E8514209}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Orders.Core", "Orders.Core\Orders.Core.csproj", "{A951DA43-99F5-4C3E-8554-2028E8514209}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utils.Kendo", "Utils.Kendo\Utils.Kendo.csproj", "{88AAC680-3651-46A3-94AC-93996FCE0899}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orders.DTO", "Orders.DTO\Orders.DTO.csproj", "{28932228-8882-4B6E-8DB9-08E2E2195CD8}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -26,6 +30,14 @@ Global
 		{A951DA43-99F5-4C3E-8554-2028E8514209}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A951DA43-99F5-4C3E-8554-2028E8514209}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A951DA43-99F5-4C3E-8554-2028E8514209}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88AAC680-3651-46A3-94AC-93996FCE0899}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88AAC680-3651-46A3-94AC-93996FCE0899}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88AAC680-3651-46A3-94AC-93996FCE0899}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88AAC680-3651-46A3-94AC-93996FCE0899}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28932228-8882-4B6E-8DB9-08E2E2195CD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28932228-8882-4B6E-8DB9-08E2E2195CD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28932228-8882-4B6E-8DB9-08E2E2195CD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28932228-8882-4B6E-8DB9-08E2E2195CD8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

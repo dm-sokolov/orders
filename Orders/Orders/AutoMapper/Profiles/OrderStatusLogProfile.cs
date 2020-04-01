@@ -1,7 +1,7 @@
 ﻿using AutoMapper;
-using Orders.Core;
 using Orders.Core.Models;
 using Orders.DTO;
+using Utils.Kendo.Extensions;
 
 namespace Orders.AutoMapper.Profiles
 {
@@ -9,7 +9,7 @@ namespace Orders.AutoMapper.Profiles
     {
         public OrderStatusLogProfile()
         {
-            CreateMap<OrderStatusLog, OrderStatusLog>();
+            CreateMap<OrderStatusLog, OrderStatusLogDto>();
             CreateMap<OrderStatusLogDto, OrderStatusLog>();
         }
     }
