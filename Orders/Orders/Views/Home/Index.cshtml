@@ -25,9 +25,10 @@
         )
         .Columns(columns =>
         {
-            columns.Bound(i => i.Id);
+            columns.Bound(i => i.Id).Width(100);
             columns.Bound(i => i.Name);
-            columns.Bound(i => i.OrderStatusToString);
+            columns.Bound(i => i.OrderStatusToString).Width(300);
+            columns.Bound(i => i.CreatedOn).Width(200);
         })
         .FullWidth()
 )

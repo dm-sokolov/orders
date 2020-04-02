@@ -40,7 +40,6 @@
                         .Items(items =>
                         {
                             items.Add().Text("Главная").Action("Index", "Home", new { area = "" });
-                            items.Add().Text("О нас").Action("About", "Home", new { area = "" });
                             items.Add().Text("Контакты").Action("Contact", "Home", new { area = "" });
                         })
             )
@@ -69,6 +68,8 @@
                 asp-fallback-src="~/lib/bootstrap/js/bootstrap.min.js"
                 asp-fallback-test="window.jQuery && window.jQuery.fn && window.jQuery.fn.modal"></script>
     </environment>
+    
+    <script src="~/js/site.js" asp-append-version="true"></script>
 
     @RenderSection("scripts", required: false)
 </body>
